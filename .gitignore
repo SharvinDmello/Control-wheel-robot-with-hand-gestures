@@ -1,0 +1,16 @@
+# Wi-Fi password
+secrets.h
+
+# Python
+venv/
+.venv/
+__pycache__/
+*.pyc
+
+# Arduino builds
+build/
+
+# Editors and OS
+.vscode/
+.idea/
+.DS_Store
